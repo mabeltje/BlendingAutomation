@@ -28,4 +28,5 @@ Plugins/*/Binaries/
 Plugins/*/Intermediate/
 
 # No content folder except EUW folder in Content
-/Content/!EUW/
+/Content/*
+!/Content/EUW/
