@@ -26,3 +26,6 @@ Thumbs.db
 # Plugin binaries and build output
 Plugins/*/Binaries/
 Plugins/*/Intermediate/
+
+# No content folder except EUW folder in Content
+/Content/!EUW/
