@@ -1,0 +1,28 @@
+# Unreal Engine Temporary Folders
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/
+
+# Visual Studio & IDE Caches
+/.vs/
+/*.sln
+/*.vcxproj
+/*.vcxproj.filters
+/*.vcxproj.user
+/*.xcodeproj
+/*.xcworkspace
+
+# OS and System Files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Auto-saved and Local Configs
+/Config/Saved/
+/Config/Layouts/
+
+# Plugin binaries and build output
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
