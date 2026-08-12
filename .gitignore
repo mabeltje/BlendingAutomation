@@ -29,4 +29,4 @@ Plugins/*/Intermediate/
 
 # No content folder except EUW folder in Content
 /Content/*
-!/Content/EUW/
+!/Content/EUW/ 
